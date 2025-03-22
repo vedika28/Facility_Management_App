@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this template
+-->
+
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" version="3.0">
+    <servlet>
+        <servlet-name>WeatherServlet</servlet-name>
+        <servlet-class>servlets.WeatherServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>WeatherServlet</servlet-name>
+        <url-pattern>/weather</url-pattern>
+    </servlet-mapping>    
+    <servlet>
+        <servlet-name>UserServlet</servlet-name>
+        <servlet-class>servlets.UserServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UserServlet</servlet-name>
+        <url-pattern>/UserServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ResidentServlet</servlet-name>
+        <servlet-class>servlets.ResidentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ResidentServlet</servlet-name>
+        <url-pattern>/ResidentServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>AdminServlet</servlet-name>
+        <servlet-class>servlets.AdminServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AdminServlet</servlet-name>
+        <url-pattern>/AdminServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>DownloadLogsServlet</servlet-name>
+        <servlet-class>servlets.DownloadLogsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DownloadLogsServlet</servlet-name>
+        <url-pattern>/DownloadLogsServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateAdminProfileServlet</servlet-name>
+        <servlet-class>servlets.UpdateAdminProfileServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateAdminProfileServlet</servlet-name>
+        <url-pattern>/UpdateAdminProfileServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ChangeAdminPasswordServlet</servlet-name>
+        <servlet-class>servlets.ChangeAdminPasswordServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ChangeAdminPasswordServlet</servlet-name>
+        <url-pattern>/ChangeAdminPasswordServlet</url-pattern>
+    </servlet-mapping>
+    <servlet>
+        <servlet-name>UpdateResidentProfileServlet</servlet-name>
+        <servlet-class>servlets.UpdateResidentProfileServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateResidentProfileServlet</servlet-name>
+        <url-pattern>/UpdateResidentProfileServlet</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ChangeResidentPasswordServlet</servlet-name>
+        <servlet-class>servlets.ChangeResidentPasswordServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ChangeResidentPasswordServlet</servlet-name>
+        <url-pattern>/ChangeResidentPasswordServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+</web-app>
+
