@@ -18,8 +18,8 @@ import java.net.URL;
 
 public class OAuth2CallbackServlet extends HttpServlet {
 
-    private static final String CLIENT_ID = "40896454393-d3ac2g2js8nv51ke8svfmhfenvhbskb9.apps.googleusercontent.com";
-    private static final String CLIENT_SECRET = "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";
+    private static final String CLIENT_ID = System.getenv("GOOGLE_CLIENT_ID");
+    private static final String CLIENT_SECRET = System.getenv("GOOGLE_CLIENT_SECRET");
     private static final String REDIRECT_URI = "http://localhost:8080/oauth2callback";
 
     @Override
